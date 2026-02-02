@@ -56,7 +56,7 @@ export const Navbar = () => {
             href="/"
             className="text-2xl md:text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-purple-400 hover:from-cyan-300 hover:to-purple-300 transition-all duration-300"
           >
-            Ishaan Bandekar
+            Smeet Nalawade
           </Link>
         </div>
 
@@ -90,7 +90,7 @@ export const Navbar = () => {
         <div className="flex justify-end items-center gap-6">
           {/* Schedule Meeting Button */}
           <Link
-            href="https://calendly.com/hire-ishaan4ai/30min"
+            href="https://calendly.com/smeetdn14/30min"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden md:flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 text-white font-medium hover:from-cyan-400 hover:to-purple-500 transition-all duration-300 shadow-lg hover:shadow-purple-500/30"

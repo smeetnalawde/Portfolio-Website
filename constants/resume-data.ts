@@ -1,87 +1,97 @@
 export const resumeData = {
   title: "Resume",
-  subtitle: "Data Scientist · ML & GenAI Engineer",
-  summary: `Data scientist with 2+ years building end-to-end ML and GenAI solutions in Python and SQL – from data ingestion and feature engineering to model development, evaluation, and deployment. Experienced with LLM applications for data extraction, RAG, and automation, with a strong focus on QA, experiment tracking, and stakeholder storytelling.`,
+  subtitle: "Machine Learning Engineer · Full Stack Data Scientist",
+  summary: "Machine Learning Engineer with 2+ years of experience building scalable AI and data systems across distributed IoT pipelines, predictive healthcare analytics, and deep learning–powered automation. Skilled in designing high-throughput ML workflows using Databricks, Spark, Snowflake, Kafka, and multi-cloud deployments (AWS, Azure, GCP). Hands-on expertise with Deep Learning (PyTorch, TensorFlow), LLMs, Computer Vision, Reinforcement Learning, and real-time model serving using Docker/Kubernetes. Proven ability to operationalize end-to-end ML systems, optimize inference latency, and deliver data-driven solutions that improve accuracy, reduce manual workload, and drive measurable business impact.",
   education: [
     {
-      degree: "M.S. in Data Science",
+      degree: "M.S. in Data Science (Mathematics)",
       school: "Stevens Institute of Technology",
       location: "Hoboken, NJ",
-      date: "May 2025",
+      date: "Expected May 2026", // Corrected per source 
       highlights: [
-        "Coursework: Machine Learning, Deep Learning, NLP, Time Series, Optimization, Statistical Modeling, GenAI.",
+        "Specialization in mathematical foundations for ML and complex data structures.",
       ],
     },
     {
-      degree: "B.Tech in Computer Science",
-      school: "Mumbai University",
-      location: "Mumbai, India",
-      date: "May 2023",
+      degree: "B.Tech in Artificial Intelligence and Machine Learning", // Corrected per source [cite: 53]
+      school: "D.Y. Patil College of Technology", // Corrected per source [cite: 51]
+      location: "Kolhapur, India",
+      date: "June 2024", // Corrected per source [cite: 54]
       highlights: [
-        "Coursework: Artificial Intelligence, Big Data Analytics, Database Management, Cloud Computing.",
+        "Core focus on AI-driven automation, Computer Vision, and Reinforcement Learning.",
       ],
     },
   ],
   skills: {
-    languages: "Python, R, SQL, PySpark, HTML/CSS, React, Next.js",
-    tools:
-      "VS Code, GitHub, Firebase, Flask, RStudio, GCP, AWS, Azure, Google Data Studio",
-    frameworks:
-      "scikit-learn, TensorFlow, PyTorch, Pandas, NumPy, Keras, XGBoost, LightGBM, Tableau, Power BI, Watsonx",
-    focusAreas:
-      "LLM apps, RAG, forecasting, EDA, hypothesis testing, A/B testing, data visualization",
+    languages: "Python (Pandas, NumPy, SQL Alchemy), SQL (PostgreSQL, MySQL), R, Rust, JavaScript, C++ ",
+    tools: "Databricks, Snowflake, Spark, Kafka, Docker, Kubernetes, AWS, Azure, GCP ",
+    frameworks: "TensorFlow, PyTorch, scikit-learn, OpenCV, MLflow, Flask, Keras ",
+    focusAreas: "LLMs, Computer Vision, Reinforcement Learning, Time Series, Distributed Training ",
   },
   experience: [
     {
-      role: "Data Engineer",
-      company: "Guiding Elephant Consulting LLC",
-      location: "Boca Raton, FL",
-      date: "Jul 2025 – Present",
+      role: "Data & Machine Learning Analyst", // Corrected per source [cite: 18]
+      company: "Veloce Tech-Insight",
+      location: "Remote/Hybrid",
+      date: "August 2023 – July 2024", // Corrected per source [cite: 19]
       bullets: [
-        "Deployed an LLM-powered chatbot fine-tuned on proprietary data, improving response accuracy and cutting customer resolution time.",
-        "Engineered a Python-based ETL and lead-generation pipeline integrating multiple APIs and NLP entity extraction to score and prioritize high-intent prospects.",
-        "Designed data quality scoring and deduplication frameworks that reduced redundant records and increased lead conversion efficiency.",
+        "Engineered high-volume distributed ML pipelines ingesting 1M+ IoT records daily using Databricks and Spark across AWS, Azure, and GCP.",
+        "Optimized Computer Vision and RL frameworks (PyTorch, OpenCV), increasing detection accuracy by 30% and stabilizing real-time throughput.",
+        "Enhanced auto-retraining workflows using Kafka and MLflow, containerizing inference in Docker/Kubernetes for 100K+ labeled samples.",
       ],
     },
     {
-      role: "Data Analyst",
-      company: "Student Residential Services, Stevens Institute of Technology",
-      location: "Hoboken, NJ",
-      date: "Sep 2024 – May 2025",
+      role: "Data Scientist Intern – Healthcare IT", // Corrected per source [cite: 25]
+      company: "Manorama Infosolutions",
+      location: "India",
+      date: "January 2023 – June 2023",
       bullets: [
-        "Built time-series monitors over database and scheduler logs with anomaly alerts, reducing report incidents.",
-        "Automated Power BI dashboards for occupancy and allocation trends, improving strategic planning and resource utilization.",
-        "Optimized ETL workflows and SQL logic to automate reporting and improve data reliability.",
-      ],
-    },
-    {
-      role: "Data Engineer Intern",
-      company: "Uniwide Industries Pvt. Ltd.",
-      location: "Mumbai, India",
-      date: "August 2022 – June 2023",
-      bullets: [
-        "Built and trained a TensorFlow-based sentiment analysis model using NLP pre-processing and deep learning, achieving 85% accuracy and outperforming legacy models by 11% in classifying customer feedback.",
-        "Automated an end-to-end NLP pipeline for text ingestion, tokenization, and inference, delivering real-time sentiment insights that empowered faster product and service adjustments.",
-        "Deployed the model into the company's CRM ecosystem, automating feedback scoring and reducing manual sentiment analysis time by 60%, while improving customer satisfaction reporting.",
+        "Analyzed 100K+ hospital and insurance records using SQL and Power BI to uncover billing errors and treatment cost efficiencies.",
+        "Integrated ML predictive models (regression, random forest) for appointment scheduling and fraud detection with 82% accuracy.",
+        "Deployed ML APIs into a Django backend, reducing data inconsistencies by 25% for clinical teams.",
       ],
     },
   ],
-  
   projects: [
     {
-      name: "Lead Generation System",
-      stack: "Python · APIs · Web Crawling · NLP · Deduplication",
+      name: "Advanced Portfolio Intelligence System",
+      stack: "Python · MongoDB · LLM · RAG · Financial NLP",
       bullets: [
-        "Designed a multi-stage ETL pipeline to crawl, clean, and enrich business leads from APIs and search engines.",
-        "Implemented enrichment, deduplication, and scoring modules that increased qualified lead yield and improved campaign performance.",
+        "Developed a semantic search engine using LLM-powered Map-Reduce summarization and hybrid vector retrieval to build thematic investment baskets.",
+        "Engineered a self-healing ETL pipeline in MongoDB that outperformed market baselines in 12-month backtesting.",
+      ],
+    },
+    
+    {
+      name: "Quantitative Stock Forecasting System",
+      stack: "Python · LSTM · XGBoost · RL · APIs",
+      bullets: [
+       "Architected an end-to-end ML pipeline integrating 5+ APIs with LSTM and XGBoost models to process millions of financial and sentiment records.",
+        "Enhanced forecasting with RL agents and LLM simulations, boosting model adaptability by 20% across 500+ market scenarios.",
+        "Developed financial forecasting MVPs achieving 15–18% improvements in forecast accuracy.",
       ],
     },
     {
-      name: "F1 Tax Navigator",
-      stack: "Python · FastAPI · Next.js · Supabase · RAG",
+      name: "Brain Tumor Segmentation (BraTS2020)",
+      stack: "PyTorch · 3D U-Net · Medical Imaging · Preprocessing",
       bullets: [
-        "Built a RAG system to help F1 students file taxes using an Ollama LLM and a curated knowledge base assembled with crawl4AI.",
-        "Implemented a secure FastAPI backend with Supabase Postgres for vector embeddings and a Next.js frontend for guided tax flows.",
+        "Built a 3D U-Net pipeline on 1TB+ MRI data with specialized preprocessing and augmentation for multi-modal tumor segmentation.",
+      ],
+    },
+    {
+      name: "Emergency Response Optimization",
+      stack: "SQL · Python · Predictive Analytics · Risk Management",
+      bullets: [
+        "Queried 5M+ records with SQL to model risk-management and incident response resource reallocation.",
+        "Optimized deployment strategies to improve emergency response times by 15%.",
+      ],
+    },
+    {
+      name: "Computer Vision for Smart Agriculture", 
+      stack: "TensorFlow · OpenCV · AWS EC2 · Docker",
+      bullets: [
+        "Implemented a CNN image classification pipeline to grade 320k+ labeled images with 95.2% accuracy.",
+        "Deployed a Flask REST API on AWS EC2 to automate real-time fruit grading, reducing interference latency by 40%.",
       ],
     },
   ],

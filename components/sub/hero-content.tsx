@@ -37,7 +37,7 @@ export const HeroContent = () => {
           <span>
             Hi, I&apos;m{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500">
-              Ishaan Bandekar
+              Smeet Nalawade
             </span>
           </span>
         </motion.div>

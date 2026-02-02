@@ -50,12 +50,12 @@ export const SOCIALS = [
   {
     name: "LinkedIn",
     icon: RxLinkedinLogo,
-    link: "https://linkedin.com/in/ishaan-bandekar",
+    link: "https://www.linkedin.com/in/smeetnalawade/",
   },
   {
     name: "GitHub",
     icon: RxGithubLogo,
-    link: "https://github.com/IshaanBandekar",
+    link: "https://github.com/smeetnalawde",
   },
 ] as const;
 
@@ -220,33 +220,40 @@ type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "Lead Generation System",
-    description: "Developed a multi-stage ETL pipeline to discover, crawl, and extract business leads from search engines and APIs, leveraging Python, Selenium-free crawlers, and NLP extraction to target specific industries and geographies for high-intent prospects. Engineered enrichment, quality scoring, and deduplication with configurable thresholds to reduce redundant records and raise qualified lead yield across targeted industry and geography campaigns.",
-    tags: ["Python", "APIs", "Web Crawling", "NLP", "Deduplication"],
-    image: "/projects/lead-generator.jpg",
-    link: "https://github.com/IshaanBandekar"
+    title: "Advance Portfolio Management System",
+    description: "Developed an end-to-end semantic search engine that transforms unstructured financial data into investment-grade intelligence for the Russell 1000. Architected a self-healing ETL pipeline using MongoDB and LLM-powered Map-Reduce summarization to identify thematic investment baskets with a Mean Reciprocal Rank (MRR@10) of 0.4347.",
+    tags: ["Python", "LLMs", "Vector Databases", "MongoDB", "Semantic Search", "ETL Pipelines", "Quantitative Finance", "Financial NLP"],
+    image: "/projects/Advance-Portfolio-Int.png",
+    link: "https://github.com/smeetnalawde/Advance-Portfolio-Intelligence-System"
   },
   {
-    title: "F1 Tax Navigator",
-    description: "Innovated a RAG (Retrieval-Augmented Generation) system to help F1 students file their taxes, using the Ollama LLM (Large Language Model) for accurate assistance. Built a secure backend with FastAPI, storing data in a Supabase Postgres SQL database optimized for handling vector embeddings. Implemented the frontend using JavaScript & Next JS, making it easy for users to navigate and complete their tax filings efficiently.",
-    tags: ["Python", "FastAPI", "Next JS", "Supabase", "LLM"],
-    image: "/projects/f1-tax-navigator.jpg",
-    link: "https://github.com/IshaanBandekar"
-  },
+    title: "Quantitative Stock Forecasting System",
+    description: "Architected a multi-modal predictive system to forecast 5-day returns and generate trade signals for high-cap tickers (AAPL, TSLA, NVDA). Built a sophisticated ETL pipeline in PostgreSQL integrating technical indicators, GNews sentiment analysis, and FRED macro-economic data, utilizing XGBoost and LSTM models to optimize risk-adjusted alpha[cite: 34, 36].",
+    tags: ["Python", "PostgreSQL", "XGBoost", "Time Series", "Tableau"],
+    image: "/projects/jakub-zerdzicki-lnuOh9vs8v0-unsplash.jpg",
+    link: "https://github.com/smeetnalawde/Quantitative-Stock-Forecasting-System"
+},
   {
-    title: "Big Data Analysis of MOX Sensor Resistance",
-    description: "Directed a project utilizing PySpark on Databricks and Google Cloud Platform, focusing on performing exploratory data analysis on a substantially large dataset comprising 3.8 million rows sourced from MOX sensors in gas chamber. Leveraged 3 models - Linear Regression, Random Forest Regression, and Gradient Boost Tree Regression to assess resistance values, honing performance across various computing nodes for efficient processing and identifying the best model.",
-    tags: ["PySpark", "Python", "SQL", "Machine Learning", "Big Data"],
-    image: "/projects/big-data.jpg",
-    link: "https://github.com/IshaanBandekar"
-  },
-  {
-    title: "Sarcasm Detector",
-    description: "Employed React JS and Python to implement machine learning algorithms like Linear SVM, Logistic Regression & Random Forest for detecting sarcasm in dataset of 150k sentences through sentiment analysis & NLP achieving an accuracy over 75%. Designed backend using Firebase and frontend with Flask integration, incorporating machine learning with User Interface.",
-    tags: ["React JS", "Python", "Firebase", "Flask", "NLP"],
-    image: "/projects/sarcasm.jpg",
-    link: "https://github.com/IshaanBandekar"
-  },
+    title: "ETF Recommender System",
+    description: "Developed a data-driven recommender system that identifies structurally similar ETFs using weight-adjusted Cosine and Jaccard similarity metrics. Engineered a robust MongoDB-backed pipeline to ingest and clean nested portfolio holdings data, enabling investors to discover alternative funds with high exposure overlap and validated allocation patterns.",
+    tags: ["Python", "MongoDB", "Data Engineering", "Scipy", "Pandas"],
+    image: "/projects/luke-chesser-JKUTrJ4vK00-unsplash.jpg",
+    link: "https://github.com/smeetnalawade/ETF-Recommender-System"
+},
+ {
+    title: "Financial Stress & Default Risk Predictor",
+    description: "Built an innovative risk modeling pipeline combining satellite imagery (Sentinel-2) and ESG sentiment analysis to predict corporate default probabilities. Engineered a multi-modal system using XGBoost and Computer Vision to correlate industrial activity patterns and labor disputes with financial liquidity, delivering real-time risk scores via a Power BI dashboard.",
+    tags: ["Computer Vision", "XGBoost", "Alternative Data", "NLP", "Power BI"],
+    image: "/projects/lonely-blue-n37BD6BFbRQ-unsplash.jpg",
+    link: "https://github.com/smeetnalawade/Financial-Stress-Default-Risk-Predictor-Using-Satellite-and-ESG-Images"
+},
+ {
+    title: "Predictive Analytics for Emergency Response Optimization",
+    description: "Developed a predictive framework using the 911 NYPD dataset to optimize emergency resource allocation by forecasting high-resolution demand patterns. Leveraged SQL to query 5M+ records and built statistical models to detect spatiotemporal anomalies, successfully improving potential response times by 15% through data-driven patrol strategies.",
+    tags: ["Python", "SQL", "Predictive Modeling", "Time Series", "Geospatial Analysis"],
+    image: "/projects/campbell-jensen-b6hJHLGpPiI-unsplash.jpg",
+    link: "https://github.com/smeetnalawade/Resource-Allocation-Optimization-and-Predictive-Analytics-for-Crime-and-Accidents-based-on-911-NYPD-"
+}
 ] as const;
 
 export const FOOTER_DATA = [
@@ -256,17 +263,17 @@ export const FOOTER_DATA = [
       {
         name: "LinkedIn",
         icon: RxLinkedinLogo,
-        link: "https://linkedin.com/in/ishaan-bandekar",
+        link: "https://www.linkedin.com/in/smeetnalawade/",
       },
       {
         name: "GitHub",
         icon: RxGithubLogo,
-        link: "https://github.com/IshaanBandekar",
+        link: "https://github.com/smeetnalawde",
       },
       {
         name: "Schedule Meeting",
         icon: FaCalendarAlt,
-        link: "https://calendly.com/hire-ishaan4ai/30min?month=2025-11",
+        link: "https://calendly.com/smeetdn14",
       }
     ],
   },
@@ -296,12 +303,12 @@ export const FOOTER_DATA = [
       {
         name: "Email Me",
         icon: null,
-        link: "mailto:hire.ishaan4ai@gmail.com",
+        link: "mailto:smeetdn14@gmail.com",
       },
       {
         name: "Phone",
         icon: null,
-        link: "tel:551-364-7772",
+        link: "tel:201-640-7196",
       },
       {
         name: "View Resume",
@@ -336,5 +343,5 @@ export const NAV_LINKS = [
 ] as const;
 
 export const LINKS = {
-  sourceCode: "https://github.com/IshaanBandekar",
+  sourceCode: "https://github.com/smeetnalawde",
 };
