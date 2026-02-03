@@ -1,11 +1,10 @@
-# Ishaan Bandekar - Data Scientist & Engineer
+# Smeet Nalawade - Data Scientist & Engineer
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/IshaanBandekar/portfolio-website?style=social)](https://github.com/IshaanBandekar/portfolio-website/stargazers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/ishaan-bandekar)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto:hire.ishaan4ai@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/smeetnalawade/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto:smeetdn14@gmail.com)
 
-Welcome to my professional portfolio! I'm Ishaan Bandekar, a passionate Data Scientist and Engineer with expertise in building data infrastructure, machine learning models, and scalable data pipelines. This portfolio showcases my projects, skills, and professional journey.
+Welcome to my professional portfolio! I'm Smeet Nalawade, a passionate Data Scientist and Engineer with expertise in building data infrastructure, machine learning models, and scalable data pipelines. This portfolio showcases my projects, skills, and professional journey.
 
 
 
@@ -29,7 +28,7 @@ Welcome to my professional portfolio! I'm Ishaan Bandekar, a passionate Data Sci
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/IshaanBandekar/portfolio-website.git
+   git clone https://github.com/smeetnalawde/Portfolio-Website.git
    cd portfolio-website
    ```
 

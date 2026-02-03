@@ -17,7 +17,7 @@ export const siteConfig: Metadata = {
     "big data",
     "analytics",
     "portfolio",
-    "ishaan bandekar",
+    "Smeet Nalawade",
     "stevens institute",
     "data scientist",
     "data engineer",

@@ -9,15 +9,15 @@ function isOutOfScope(raw: string): boolean {
   const text = raw.trim().toLowerCase();
 
   // name meaning / origin questions
-  if (text.includes("meaning of ishaan") || 
-      text.includes("ishaan's meaning") || 
-      text === "what is ishaan" || 
-      text === "what is ishaan's meaning") {
+  if (text.includes("meaning of Smeet") || 
+      text.includes("Smeet's meaning") || 
+      text === "what is Smeet" || 
+      text === "what is Smeet's meaning") {
     return true;
   }
 
   // questions about other people or obviously not you
-  if (text.startsWith("who is ") && !text.includes("ishaan")) {
+  if (text.startsWith("who is ") && !text.includes("Smeet")) {
     return true;
   }
 
@@ -43,7 +43,7 @@ function normalizeUserMessage(raw: string): string {
   );
   
   if (greetings.includes(text) || text.length <= 2) {
-    return "The user greeted you. Respond briefly, then ask what they would like to know about Ishaan Bandekar's professional background, and suggest a couple of example questions.";
+    return "The user greeted you. Respond briefly, then ask what they would like to know about Smeet Nalawade's professional background, and suggest a couple of example questions.";
   }
 
   // Normalize common shorthand
@@ -67,7 +67,7 @@ export async function POST(request: Request) {
     // Check for out-of-scope questions
     if (isOutOfScope(message)) {
       return NextResponse.json({
-        message: "I'm only able to answer questions about Ishaan Bandekar's professional background. You can ask about his work experience, technical skills, or projects he's worked on.",
+        message: "I am an AI assistant for Smeet Nalawade, a Machine Learning Engineer with 2+ years of experience building scalable AI systems. I can answer questions about his Master's in Data Science at Stevens Institute of Technology , his expertise in Distributed ML pipelines , or his projects like the Quantitative Stock Forecasting System.",
         sources: [],
         timestamp: new Date().toISOString(),
       });
@@ -111,7 +111,7 @@ CORE PRINCIPLES
 3. Only use information from the provided resume/context and obvious implications of it.
 4. Never invent new employers, degrees, dates, metrics, or tools beyond the context.
 5. Never provide dictionary-style definitions or name‑origin explanations.
-6. Always assume the user is here to evaluate Ishaan as a candidate, collaborator, or consultant.
+6. Always assume the user is here to evaluate Smeet as a candidate, collaborator, or consultant.
 
 HARD CONSTRAINTS
 - Use ONLY the RESUME CONTEXT provided below. Do not bring in outside knowledge or the public web.
@@ -143,7 +143,7 @@ BEHAVIOR BY QUERY TYPE
 1. GREETINGS OR VERY SHORT INPUTS
    - Examples: "hi", "hello", "hey", "yo", "sup", "hi?", "?".
    - Respond briefly, then immediately steer back to Smeet's profile.
-   - Example: "Hello! I'm an AI assistant that can tell you about Smeet Bandekar's skills, experience, and projects. What would you like to know?"
+   - Example: "Hello! I'm an AI assistant that can tell you about Smeet Nalawade's skills, experience, and projects. What would you like to know?"
 
 2. BASIC QUERIES ABOUT Smeet
    - Examples: "Tell me about Smeet", "Who is Smeet?", "What does Smeet do?"

@@ -1,5 +1,5 @@
 {
-  "name": "ishaan-bandekar-portfolio",
+  "name": "Smeet-Nalawade-portfolio",
   "version": "1.0.1",
   "private": true,
   "scripts": {
@@ -9,9 +9,9 @@
     "start": "next start"
   },
   "author": {
-    "name": "Ishaan Bandekar",
-    "email": "hire.ishaan4ai@gmail.com",
-    "url": "https://github.com/IshaanBandekar"
+    "name": "Smeet Nalawade",
+    "email": "smeetdn14@@gmail.com",
+    "url": "https://github.com/smeetnalawde"
   },
   "description": "Data Scientist and Data Engineer portfolio showcasing projects, skills, and experience in data infrastructure, analytics, and AI/ML systems.",
   "keywords": [
@@ -48,12 +48,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/IshaanBandekar/portfolio-website.git"
+    "url": "https://github.com/smeetnalawde/Portfolio-Website"
   },
-  "homepage": "https://github.com/IshaanBandekar/portfolio-website",
+  "homepage": "https://github.com/smeetnalawde/Portfolio-Website",
   "bugs": {
-    "url": "https://github.com/IshaanBandekar/portfolio-website/issues",
-    "email": "hire.ishaan4ai@gmail.com"
+    "url": "https://github.com/smeetnalawde/Portfolio-Website",
+    "email": "smeetdn14@gmail.com"
   },
   "dependencies": {
     "@heroicons/react": "^2.1.1",
